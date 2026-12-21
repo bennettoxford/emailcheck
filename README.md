@@ -24,7 +24,7 @@ Then add an entry to the `repos` list:
 ```yaml
 repos:
   - repo: https://github.com/bennettoxford/emailcheck
-    rev: v1.0.1
+    rev: v1.1.0
     hooks:
       - id: emailcheck
 ```
